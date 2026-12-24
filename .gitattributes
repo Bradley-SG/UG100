@@ -1,0 +1,3 @@
+# Store every game file exactly as uploaded (no line-ending changes).
+# Run 3 needs Windows line endings in its .txt level files.
+* -text
